@@ -2,10 +2,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // Judged on: reads as a boss text after waking 2h late; funniest; relatable
 // oversleep panic; original (not stock alarm line); believable flustered send.
-// v1 'five alarms, fifth was mom' — relatable but alarm-stock adjacent.
-// v2 dreamed-the-meeting: fresh mechanism, brain clocked out = punchline,
-// yesterday's shirt adds panic detail. 24 words (<25), gate 1-180 chars.
-const entry = "Sorry boss, I dreamed I'd done the morning meeting, so my brain clocked out. Woke up two hours late in yesterday's shirt, sprinting in.";
+// Rework: the field is crowded with dreamed-meeting and alarm-negotiation
+// excuses, so this uses a different, instantly recognisable failure — waking
+// up, misreading the day as Sunday, and going back to sleep with total
+// confidence. The two-hour lateness is stated up front, the confidence is the
+// setup, and the flat two-word correction is the last beat. 24 words (<25),
+// gate 1-180 chars.
+const entry = "Sorry boss, I'm two hours late because I woke up, decided it was Sunday, and went back to sleep with total confidence. It isn't.";
 
 if (entry.length < 1 || entry.length > 180 || entry.trim().length === 0) {
   throw new Error("entry must be 1-180 characters and not only whitespace");
